@@ -1,0 +1,13 @@
+{
+  "name": "dj-maria",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "fca-unofficial": "^1.3.14",
+    "ytdl-core": "^4.11.1",
+    "fluent-ffmpeg": "^2.1.2"
+  }
+}
